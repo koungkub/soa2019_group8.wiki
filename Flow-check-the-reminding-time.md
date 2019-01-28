@@ -1,6 +1,6 @@
 ![qr code](https://raw.githubusercontent.com/koungkub/soa2019_group8/master/pic/user_qr_code.jpg)
 
-ลูกค้าต้องสแกน qr code เพื่อไปยังหน้าเว็บที่แสดงเวลาที่ยังคงเหลืออยู่ และจำนวนเงินที่ลูกค้าต้องจ่าย
+ลูกค้าต้องสแกน qr code เพื่อแสดงเวลาที่ยังคงเหลืออยู่ และจำนวนเงินที่ลูกค้าต้องจ่าย
 
 ![user free](https://raw.githubusercontent.com/koungkub/soa2019_group8/master/pic/user_free.jpg)
 
