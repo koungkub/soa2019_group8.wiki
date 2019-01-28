@@ -9,3 +9,11 @@
 ![user paid](https://raw.githubusercontent.com/koungkub/soa2019_group8/master/pic/user_paid.jpg)
 
 ลูกค้าจะสามารถตรวจสอบเวลาส่วนเกินได้ และเวลาส่วนเกินนี้ก้จะนำไปคิดค่าใช้จ่ายที่ลูกค้าต้องจ่าย
+
+![user discount](https://raw.githubusercontent.com/koungkub/soa2019_group8/master/pic/user_discount.jpg)
+
+หากลูกค้าต้องการเพิ่มเวลาในการจอด สามารถใช้ code เพื่อเพิ่มเวลาจอดได้
+
+![user discount plus paid](https://raw.githubusercontent.com/koungkub/soa2019_group8/master/pic/user_paid_plus_discount.jpg)
+
+เมื่อลูกค้าทำการใส่ code ส่วนลดแล้ว หน้าต่างจะแสดงจำนวนเงินทั้งหมดที่ลูดค้าได้ทำการจ่าย
