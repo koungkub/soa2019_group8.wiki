@@ -4,4 +4,4 @@
 
 ![receipt](https://raw.githubusercontent.com/koungkub/soa2019_group8/master/pic/receipt_card.jpg)
 
-ทางร้านจะทำการให้ code ส่วนลดกับลูกค้า
+ทางร้านต้องให้ code ส่วนลดกับลูกค้า
