@@ -16,4 +16,4 @@
 
 ![user discount plus paid](https://raw.githubusercontent.com/koungkub/soa2019_group8/master/pic/user_paid_plus_discount.jpg)
 
-เมื่อลูกค้าทำการใส่ code ส่วนลดแล้ว หน้าต่างจะแสดงจำนวนเงินทั้งหมดที่ลูดค้าได้ทำการจ่าย
+เมื่อลูกค้าทำการใส่ code ส่วนลดแล้ว หน้าต่างจะแสดงจำนวนเงินทั้งหมดที่ลูกค้าได้ทำการจ่ายภายในห้าง และจะแสดงค่าใช้จ่ายในการจอดรถ
