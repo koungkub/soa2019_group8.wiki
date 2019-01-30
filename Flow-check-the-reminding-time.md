@@ -1,4 +1,4 @@
-![qr code](https://raw.githubusercontent.com/koungkub/soa2019_group8/master/pic/user_qr_code.jpg)
+![qr code](https://raw.githubusercontent.com/koungkub/soa2019_group8/master/pic/user_scan.jpg)
 
 ลูกค้าต้องสแกน qr code เพื่อแสดงเวลาที่ยังคงเหลืออยู่ และจำนวนเงินที่ลูกค้าต้องจ่าย
 
@@ -14,6 +14,6 @@
 
 หากลูกค้าต้องการเพิ่มเวลาในการจอด สามารถใช้ code เพื่อเพิ่มเวลาจอดได้
 
-![user discount plus paid](https://raw.githubusercontent.com/koungkub/soa2019_group8/master/pic/user_paid_plus_discount.jpg)
+![user can use discount](https://raw.githubusercontent.com/koungkub/soa2019_group8/master/pic/user_paid_discount.jpg)
 
 เมื่อลูกค้าทำการใส่ code ส่วนลดแล้ว หน้าต่างจะแสดงจำนวนเงินทั้งหมดที่ลูกค้าได้ทำการจ่ายภายในห้าง และจะแสดงค่าใช้จ่ายในการจอดรถ
