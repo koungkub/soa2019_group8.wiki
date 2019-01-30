@@ -1,4 +1,4 @@
-![staff give a parking card](https://raw.githubusercontent.com/koungkub/soa2019_group8/master/pic/satff_receive_card.jpg)
+![staff issue parking card](https://raw.githubusercontent.com/koungkub/soa2019_group8/master/pic/staff_issue_parking_card.jpg)
 
 ทางห้างทำการออกบัตรจอดรถให้กับลูกค้า
 
