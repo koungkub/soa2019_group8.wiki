@@ -1,6 +1,6 @@
 ![flow of staff](https://raw.githubusercontent.com/koungkub/soa2019_group8/master/pic/flow_staff.jpg)
 
-# 1. พนังงานทำการกรอกค่าใช้จ่ายลูกค้่า
+# 1. พนังงานทำการกรอกค่าใช้จ่ายลูกค้า
 
 ![staff](https://raw.githubusercontent.com/koungkub/soa2019_group8/master/pic/staff.jpg)
 
