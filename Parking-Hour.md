@@ -7,7 +7,6 @@
 
 ## Core service
 - คำนวณค่าใช้จ่ายในการจอดรถ
-- คำนวณเวลาในการจอดรถ
 
 ## Feature list and Business service
 - สแกน qr code เพื่อดูรายละเอียดการจอด
