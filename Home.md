@@ -1,8 +1,8 @@
-### Welcome to the Parking hour wiki! :wave:
+**Welcome to the Parking hour wiki!**
  
-# Content
-1. [Parking hour overview](https://github.com/koungkub/soa2019_group8/wiki/Parking-Hour)
+### Content
+1. [Overview](https://github.com/koungkub/soa2019_group8/wiki/Parking-Hour)
 2. [Features](https://github.com/koungkub/soa2019_group8/wiki/All-flow-of-project)
-   * Flow : Check the reminding time
-   * Flow : Give a receipt
-   * Flow : Issue parking card
+ - Flow: สแกน QR Code เพื่อจอดรถ
+ - Flow: ใช้ส่วนลด
+ - Flow: การชำระเงินและออกจากระบบ
