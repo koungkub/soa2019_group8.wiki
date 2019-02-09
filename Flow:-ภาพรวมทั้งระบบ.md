@@ -1,1 +1,34 @@
 ![all](https://raw.githubusercontent.com/koungkub/soa2019_group8/master/pic/flow_all.jpg)
+
+## Roles
+- ลูกค้า
+- พนักงาน
+
+## Action ลูกค้า scan QR Code เพื่อยืนยันการเข้าจอดรถ
+
+|Endpoint|Actor|Database|Pros|Cons|
+|--------|-----|--------|----|----|
+|`GET /parking/entrance`| ลูกค้า | MySQL| 1. ต้องการ ACID <br> 2. ข้อมูลมีโครงสร้างที่ชัดเจน| 1. insert ข้อมูลได้ช้า <br> 2. ต้องรู้ SQL Command|
+
+## Action ลูกค้า ดูข้อมูลการจอดรถและ ส่วนลด
+
+|Endpoint|Actor|Database|Pros|Cons|
+|--------|-----|--------|----|----|
+|`GET /parking`|ลูกค้า|MySQL|1. ต้องการ ACID <br> 2. ข้อมูลมีโครงสร้างที่ชัดเจน | 1. query ข้อมูลได้ช้า <br> 2. ต้องรู้ SQL Command|
+
+
+## Action ลูกค้า scan QR Code เพื่อใช้ส่วนลด
+
+|Endpoint|Actor|Database|Pros|Cons|
+|--------|-----|--------|----|----|
+|`GET /discount/${code}`|ลูกค้า| MySQL|  1. ต้องการ ACID <br> 2. ข้อมูลมีโครงสร้างที่ชัดเจน| 1. insert ข้อมูลได้ช้า <br> 2. ต้องรู้ SQL Command|
+
+## Action ลูกค้า scan QR Code เพื่อออกจากที่จอดรถและ จ่ายเงิน
+|Endpoint|Actor|Database|Pros|Cons|
+|--------|-----|--------|----|----|
+|`GET /parking/exit`|ลูกค้า|MySQL|1. ต้องการ ACID <br> 2. ข้อมูลมีโครงสร้างที่ชัดเจน | 1. query ข้อมูลได้ช้า <br> 2. ต้องรู้ SQL Command|
+
+## Action พนักงาน กรอกค่าใใช้จ้่ยของลูกค้าเพื่อ generate QR Code ส่วนลด
+|Endpoint|Actor|Database|Pros|Cons|
+|--------|-----|--------|----|----|
+|`GET /admin/discount/${amount}`|พนักงาน|redis|1. ต้องการความรวดเร็วในการ generate <br> 2. ไม่ได้ต้องการเก็บข้อมูลแบบถาวร <br> | 1. ข้อมูลอาจสูญหายได้|
